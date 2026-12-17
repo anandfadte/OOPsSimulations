@@ -1,6 +1,6 @@
 # OOP Inheritance Playground
 
-[![Open Live Demo](https://img.shields.io/badge/Open_Live_Demo-GitHub_Pages-2563eb?style=for-the-badge&logo=github)](https://your-username.github.io/oop-inheritance-playground/)
+[![Open Live Demo](https://img.shields.io/badge/Open_Live_Demo-GitHub_Pages-2563eb?style=for-the-badge&logo=github)](https://anandfadte.github.io/OOPsSimulations/)
 
 An interactive, static, client-side educational web app that teaches **Python Object-Oriented Programming (OOP) Inheritance** by visualizing class hierarchies, object instantiation, inherited vs. overridden members, Python's **C3 Method Resolution Order (MRO)**, and step-by-step execution flow.
 
@@ -37,4 +37,4 @@ npm run build
 
 ## GitHub Pages Deployment
 
-Update `https://your-username.github.io/oop-inheritance-playground/` above with your GitHub username/organization, enable **GitHub Pages (GitHub Actions)** in repository settings, and push to `main`. The included `.github/workflows/deploy.yml` builds and deploys `dist/` automatically.
+Enable **GitHub Pages (GitHub Actions)** in repository settings (`https://github.com/anandfadte/OOPsSimulations/settings/pages`), and push to `main`. The included `.github/workflows/deploy.yml` builds and deploys `dist/` automatically to `https://anandfadte.github.io/OOPsSimulations/`.
